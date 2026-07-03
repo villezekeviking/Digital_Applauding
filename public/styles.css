@@ -1,0 +1,92 @@
+:root {
+  --neg: #e5484d;
+  --pos: #30a46c;
+  --bg: #f7f8fa;
+  --card: #ffffff;
+  --text: #1a1a2e;
+  --muted: #6b7280;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+h1 { margin: 0 0 .25rem; font-size: 1.9rem; }
+.subtitle { margin: 0 0 1.75rem; color: var(--muted); }
+.selectors {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  font-weight: 600;
+  font-size: .9rem;
+}
+select {
+  padding: .7rem .8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: var(--card);
+}
+.applause {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.clap {
+  border: none;
+  border-radius: 16px;
+  padding: 1.5rem 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .4rem;
+  transition: transform .08s ease, filter .15s ease;
+}
+.clap span { font-size: 1.6rem; }
+.clap:active { transform: scale(.95); }
+.clap:hover { filter: brightness(1.07); }
+.big-neg { background: var(--neg); }
+.neg { background: var(--neg); opacity: .7; }
+.pos { background: var(--pos); opacity: .8; }
+.big-pos { background: var(--pos); }
+.results {
+  background: var(--card);
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+}
+.results h2 { margin: 0 0 1rem; font-size: 1.2rem; }
+.stats { display: flex; gap: 2rem; }
+.stat { display: flex; flex-direction: column; }
+.stat span { font-size: 2rem; font-weight: 800; }
+.stat small { color: var(--muted); }
+.hint { color: var(--muted); font-size: .85rem; margin-bottom: 0; }
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--text);
+  color: #fff;
+  padding: .7rem 1.2rem;
+  border-radius: 999px;
+  font-size: .9rem;
+}

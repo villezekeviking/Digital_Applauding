@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Applauding</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Digital Applauding</h1>
+    <p class="subtitle">Give live feedback during the session.</p>
+
+    <div class="selectors">
+      <label>
+        Event
+        <select id="eventSelect"><option value="">Loading...</option></select>
+      </label>
+      <label>
+        Session
+        <select id="sessionSelect" disabled><option value="">Select an event first</option></select>
+      </label>
+    </div>
+
+    <div class="applause" id="applause" hidden>
+      <button class="clap big-neg" data-value="-5">Strongly Disagree<span>-5</span></button>
+      <button class="clap neg" data-value="-1">Disagree<span>-1</span></button>
+      <button class="clap pos" data-value="1">Agree<span>+1</span></button>
+      <button class="clap big-pos" data-value="5">Strongly Agree<span>+5</span></button>
+    </div>
+
+    <div class="results" id="results" hidden>
+      <h2>Live results</h2>
+      <div class="stats">
+        <div class="stat"><span id="netScore">0</span><small>Net score</small></div>
+        <div class="stat"><span id="totalClaps">0</span><small>Total claps</small></div>
+      </div>
+      <p class="hint">Updates automatically every few seconds.</p>
+    </div>
+
+    <p class="toast" id="toast" hidden></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
